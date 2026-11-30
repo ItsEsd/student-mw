@@ -306,7 +306,7 @@ function deletelistrslt(label) {
   document.getElementById("falsebacktwo").style.display = "block";
   var eid = $("#email").val();
   const srpturl =
-    "https://script.google.com/macros/s/AKfycbzn36BI7hLV1wYljOfGQQyHxmPbQ2KY7aI7vP2hBHH6Vz3yd4pIIajk9_GMgk5ZD_yF/exec";
+    "https://script.google.com/macros/s/AKfycbwTJipEONSrXhEI3X0Mg-OkPoR8MR7rPooXOTSfnspXTijEdz9hP0gTVQPISy8cPAFr/exec";
   const url = `${srpturl}?action=delsvexm&eid=${eid}&emid=${examid}&callback=ctrlqsvdexms`;
 
   console.log("Fetching:", url);

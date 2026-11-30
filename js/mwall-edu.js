@@ -1435,7 +1435,7 @@ function ctrlq(e) {
 }
 function getenrolledexm() {
   const scriptUrl =
-    "https://script.google.com/macros/s/AKfycbzn36BI7hLV1wYljOfGQQyHxmPbQ2KY7aI7vP2hBHH6Vz3yd4pIIajk9_GMgk5ZD_yF/exec";
+    "https://script.google.com/macros/s/AKfycbwTJipEONSrXhEI3X0Mg-OkPoR8MR7rPooXOTSfnspXTijEdz9hP0gTVQPISy8cPAFr/exec";
   const email = $("#email").val().trim();
 
   if (!email) {
