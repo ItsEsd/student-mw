@@ -4,7 +4,7 @@ chresult.addEventListener("submit", (event) => {
   var enps = JSON.stringify($("#checkexamps").val());
   var url1 = "https://script.google.com/macros/s/";
   var url2 =
-    "AKfycbyjZr_GlLG5IEBabVp79cQHSwIDovEoZc5KHEBFI2vpI5cb2H14qkqkdPI-quXuIKtn";
+    "AKfycbz-vn7L1ADK64UxBaR7MyCN6_6LOeg_ahOb28sA4YtNIXHqQZvwm1iSaXVma8lFAbGH";
   var url =
     url1 +
     url2 +
@@ -217,7 +217,7 @@ function shoeprevexresult(label) {
   var enrps = JSON.stringify(z[posofinput].value);
   var url1 = "https://script.google.com/macros/s/";
   var url2 =
-    "AKfycbyjZr_GlLG5IEBabVp79cQHSwIDovEoZc5KHEBFI2vpI5cb2H14qkqkdPI-quXuIKtn";
+    "AKfycbz-vn7L1ADK64UxBaR7MyCN6_6LOeg_ahOb28sA4YtNIXHqQZvwm1iSaXVma8lFAbGH";
   var url =
     url1 +
     url2 +
