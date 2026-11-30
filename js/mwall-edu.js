@@ -1359,7 +1359,7 @@ function enrollassignst(examid, epass, btn) {
   // Build URL
   var url1 = "https://script.google.com/macros/s/";
   var url2 =
-    "AKfycbyDk5R45PPkZBa-iSC22_ZFqdn_H4Y8fmEexD0Chx2jif8yad5-IpLpK1DeueUbDkqqfg";
+    "AKfycbx3VIdIxdHxEf7QzpTgzvCt3tYqlmgQNfIEjUjsuGTUKnWYfqx248Ig7A14_oEjt44CFw";
   var url =
     url1 +
     url2 +
